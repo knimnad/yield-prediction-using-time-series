@@ -1,0 +1,12 @@
+WHEAT CROP YIELD - DATASET INFORMATION
+======================================================================
+
+train_end_date: 2022-12-31 00:00:00
+test_start_date: 2023-01-01
+train_samples: 3287
+test_samples: 365
+num_features: 7
+feature_names: ['Temperature', 'Humidity', 'Wind_Speed', 'Soil_Loamy', 'Soil_Peaty', 'Soil_Saline', 'Soil_Sandy']
+numeric_features: ['Soil_pH', 'Temperature', 'Humidity', 'Wind_Speed', 'N', 'P', 'K', 'Soil_Quality']
+boolean_features: ['Soil_Clay', 'Soil_Loamy', 'Soil_Peaty', 'Soil_Saline', 'Soil_Sandy']
+target: Crop_Yield
