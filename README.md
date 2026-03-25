@@ -92,3 +92,23 @@ yield_prediction/
 
 - Main demonstrated workflow: wheat monthly yield by soil type.
 - Data files for multiple crops are included, so the same pipeline can be extended crop-by-crop.
+
+## Results Template (Fill After Next Run)
+
+Use this quick template to record your latest evaluation metrics.
+
+```text
+Run Date: YYYY-MM-DD
+Dataset Split: train = <period>, test = <period>
+
+Model Comparison (Overall Test Set)
+| Model               | MAE    | RMSE   | R2     |
+|---------------------|--------|--------|--------|
+| SARIMAX             |        |        |        |
+| XGBoost             |        |        |        |
+| Random Forest       |        |        |        |
+| Ensemble (if used)  |        |        |        |
+
+Best Model: <name>
+Notes: <key observations>
+```
